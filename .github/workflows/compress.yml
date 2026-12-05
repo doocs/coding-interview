@@ -20,7 +20,7 @@ jobs:
 
       - name: Compress Images
         id: calibre
-        uses: calibreapp/image-actions@1.5.0
+        uses: calibreapp/image-actions@1.6.0
         with:
           githubToken: ${{ secrets.ACTION_TOKEN }}
           compressOnly: true
